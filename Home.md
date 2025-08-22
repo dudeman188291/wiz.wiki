@@ -1,0 +1,20 @@
+# Welcome to the Wiz Wiki!
+
+## WHAT IS WIZ?
+Wiz is an **open-source, independent but Solaris-based GUI-first OS** which is modern but good for an old computer! It uses OpenSolaris 134 kernel, which is optimized for a more modern yet lightweight experience. You can optionally download Blender and Apache OpenOffice bundled with the installer!
+
+## WHY DOES THIS WIKI EXIST?
+Because it provides all the information for Wiz, *and* helps with understanding Wiz!
+
+## WHERE TO DOWNLOAD WIZ?
+You can download it from `dudeman188291/wiz` in the `/downloads` folder.
+
+### GUIDELINES      
+Here are the guidelines:      
+1. ALL PAGES MUST BE AT LEAST RELATED TO WIZ AND/OR SUN SOLARIS/OPENSOLARIS.      
+2. YOU CAN OPINION AS LONG AS IT IS NOT CONTROVERSIAL AND/OR DOES NOT GET IN THE WAY OF THE WIKI PAGE (E.G, "OPENSOLARIS IS A NICE OPERATING SYSTEM" IS ALLOWED AND SO IS "SOME PEOPLE FIND WIZDESK VERY ANNOYING", BUT "I HATE X11, BLAH BLAH" OR "LINUX IS BETTER THAN WINDOWS" IS NOT ALLOWED).       
+3. ALL PAGES MUST AT LEAST BE APPROPRIATE. ANY INAPPROPRIATE CONTENT (LIKE NSFW CONTENT) IS NOT TOLERATED.       
+4. MEMES ARE ALLOWED AS LONG AS THEY ARE NOT CONTROVERSIAL AND/OR EXTREMELY DISTRACTING. 
+5. YOU MUST RESPECT ANY USERS THAT YOU MENTION IN YOUR PAGES (E.G, "(USERNAME) IS COOL" IS ALLOWED, BUT "(USERNAME) VOMITS ON CATS AND SMELLS LIKE FARTS" IS NOT ALLOWED.).
+6. HUMOR IS ALLOWED EXCEPT FOR STUFF LIKE DARK HUMOR OR TOILET HUMOR.
+7. NO BAD WORDS, RACIAL SLURS, OR HOMOPHOBIC SLURS IN YOUR PAGES.
